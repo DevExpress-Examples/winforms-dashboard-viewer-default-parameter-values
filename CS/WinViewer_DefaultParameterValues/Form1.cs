@@ -18,7 +18,7 @@ namespace WinViewer_DefaultParameterValues {
         }
         private void dashboardViewer1_ConfigureDataConnection(object sender, DashboardConfigureDataConnectionEventArgs e) {
             if (e.DataSourceName == "SQL Data Source 1")
-                e.ConnectionParameters = new Access97ConnectionParameters(@"..\..\Data\nwind.mdb", "", "");
+                e.ConnectionParameters = new SQLiteConnectionParameters(@"..\..\Data\nwind.db", "");
         }
     }
 }

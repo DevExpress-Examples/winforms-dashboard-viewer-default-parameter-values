@@ -22,7 +22,7 @@ Namespace WinViewer_DefaultParameterValues
 
 		Private Sub dashboardViewer1_ConfigureDataConnection(ByVal sender As Object, ByVal e As DashboardConfigureDataConnectionEventArgs) Handles dashboardViewer1.ConfigureDataConnection
 			If e.DataSourceName = "SQL Data Source 1" Then
-				e.ConnectionParameters = New Access97ConnectionParameters("..\..\Data\nwind.mdb", "", "")
+				e.ConnectionParameters = New SQLiteConnectionParameters("..\..\Data\nwind.db", "")
 			End If
 		End Sub
 	End Class

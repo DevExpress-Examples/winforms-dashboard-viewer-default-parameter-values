@@ -84,7 +84,7 @@
             this.cardDashboardItem1.Cards.AddRange(new DevExpress.DashboardCommon.Card[] {
             card1});
             this.cardDashboardItem1.ComponentName = "cardDashboardItem1";
-            dimension1.DataMember = "Customers.CompanyName";
+            dimension1.DataMember = "CustomerName";
             this.cardDashboardItem1.DataItemRepository.Clear();
             this.cardDashboardItem1.DataItemRepository.Add(dimension1, "DataItem0");
             this.cardDashboardItem1.DataItemRepository.Add(measure1, "DataItem1");
@@ -106,7 +106,7 @@
             table1.Name = "Invoices";
             columnExpression1.Table = table1;
             column1.Expression = columnExpression1;
-            columnExpression2.ColumnName = "Customers.CompanyName";
+            columnExpression2.ColumnName = "CustomerName";
             columnExpression2.Table = table1;
             column2.Expression = columnExpression2;
             columnExpression3.ColumnName = "OrderDate";
@@ -137,7 +137,7 @@
             table2.Name = "Invoices";
             columnExpression6.Table = table2;
             column6.Expression = columnExpression6;
-            columnExpression7.ColumnName = "Customers.CompanyName";
+            columnExpression7.ColumnName = "CustomerName";
             columnExpression7.Table = table2;
             column7.Expression = columnExpression7;
             selectQuery2.Columns.Add(column6);
@@ -231,7 +231,7 @@
             dashboardParameter1.Description = "Select companies:";
             dynamicListLookUpSettings1.DataMember = "Invoices_DashboardParameterSource";
             dynamicListLookUpSettings1.DataSourceName = "dashboardSqlDataSource1";
-            dynamicListLookUpSettings1.DisplayMember = "Customers.CompanyName";
+            dynamicListLookUpSettings1.DisplayMember = "CustomerName";
             dynamicListLookUpSettings1.ValueMember = "CustomerID";
             dashboardParameter1.LookUpSettings = dynamicListLookUpSettings1;
             dashboardParameter1.Name = "customerIdParameter";
